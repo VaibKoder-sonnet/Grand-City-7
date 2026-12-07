@@ -1,0 +1,19 @@
+GRAND-CITY-7-MOBILE/
+│
+├── project.godot
+├── export_presets.cfg
+├── README.md
+│
+├── scenes/
+│   └── main.tscn
+│
+├── scripts/
+│   ├── main.gd
+│   ├── player.gd
+│   ├── car.gd
+│   ├── hud.gd
+│   └── joystick.gd
+│
+└── .github/
+    └── workflows/
+        └── android.yml
